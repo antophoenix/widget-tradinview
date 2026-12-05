@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "monkey-indicator-scripting": {
+      "type": "http",
+      "url": "https://dmcharts.com/pine-mcp/mcp"
+    }
+  }
+}
