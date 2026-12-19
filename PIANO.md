@@ -86,7 +86,10 @@ comprensione scritta e orale).
 
 **Dove arrivare:** un prodotto chiaro, con un cliente tipo, un prezzo e una pagina di vendita.
 
-- [ ] Rifare la dashboard nello stile del reel Instagram indicato (serve vederlo: video o screenshot)
+- [x] Stile scelto dal reel: `design/stile-dashboard.md` (vetro, bagliori, interattiva, 5 palette)
+- [x] `index.html` rifatta nel nuovo stile, con Impostazioni per cambiare i colori, checklist "Prima di operare" e tessere delle borse (19/12)
+- [ ] Sniper Dashboard nel nuovo stile (affidata alla sua chat sul PC, 19/12: parte quando riaccendi il PC)
+- [ ] Dashboard dell'assistente e app di Grace nel nuovo stile (affidate a Nyx, 19/12)
 - [?] A chi venderla (trader principianti, prop trader, community)?
 - [ ] Definire cosa fa in una frase
 - [ ] Verificare che i widget TradingView si possano usare in un prodotto a pagamento (condizioni d'uso)
@@ -113,7 +116,8 @@ con i risultati misurati.
 - [x] TikTok di Aurora collegato a vidIQ
 - [ ] Completare il login Higgsfield dal PC
 - [ ] Didascalia per il video pronto, poi pubblicazione
-- [ ] Pulizia PC: cancellare video e caroselli già pubblicati (affidata alla chat Fintokei, 19/12; cancella solo dopo il tuo ok)
+- [x] Pulizia PC: circa 815 MB di video già pubblicati spostati nel Cestino (19/12). **Da fare tu: svuotare il Cestino.** Tenuti: reel stivale non pubblicato, immagini di riferimento di Aurora, script
+- [ ] Produzione video affidata alla chat Fintokei (ha Gemini): genera lei, tu scarichi e controlli prima di pubblicare (19/12)
 - [x] Analisi trend con vidIQ (20 crediti, 19/12) e piano di 90 giorni: `aurora/piano-90-giorni.md`
 - [?] La challenge raccontata da Aurora va fatta su Fintokei (oggi il bot gira su FundedNext)
 - [ ] Regole: etichetta "contenuto generato con AI" e indicazione chiara dei contenuti sponsorizzati
@@ -137,7 +141,8 @@ Esempio: "Lunedì turno 6-14 → 15:30 palestra, 17:00 inglese 25 min, 17:30 stu
 - [ ] Attività programmata: piano del giorno ogni mattina e riepilogo della settimana ogni domenica
 - [ ] Cartella orari sul PC: Nyx legge la foto e inserisce turni, lezioni e tutoraggi nel calendario (affidato alla chat di Nyx, 19/12)
 - [ ] Lezioni sincrone e tutoraggi nel calendario
-- [ ] Calendario condiviso con Grace (calendario "Famiglia" di Google): impegni di famiglia, palestra, studio;
-      per i social solo "Pubblicazione Instagram/TikTok", senza dettagli
+- [ ] Calendario condiviso con Grace, consultabile dalla sua app: lei vede gli impegni e scrive cosa c'è da fare;
+      per i social solo "Pubblicazione Instagram/TikTok", senza dettagli. **Grace non riceve notifiche**
+- [ ] Avvisi solo per te, tramite Outlook (Google Calendar resta fuori), affidati a Nyx (19/12)
 - [ ] App semplice per Grace (Android): calendario + lista della spesa condivisa a macro-aree + note vocali (affidata alla chat di Nyx, 19/12)
 - [x] Scheda palestra leggibile dall'assistente ("palestra giorno 1" → un esercizio alla volta)
