@@ -120,7 +120,8 @@ con i risultati misurati.
 - [ ] Produzione video affidata alla chat Fintokei (ha Gemini): genera lei, tu scarichi e controlli prima di pubblicare (19/12)
 - [x] Analisi trend con vidIQ (20 crediti, 19/12) e piano di 90 giorni: `aurora/piano-90-giorni.md`
 - [x] La challenge raccontata da Aurora è quella vera su Fintokei (19/12)
-- [x] TikTok @auroraAifx: solo lifestyle e Aurora, niente Fintokei né affiliazione; il link va solo su Instagram @antofxai con #adv (19/12)
+- [x] TikTok @auroraAifx: solo lifestyle e Aurora (19/12)
+- [x] **Per ora nessun nome di prop firm, né su TikTok né su Instagram**: non siamo ancora affiliati. Prima i follower, poi l'affiliazione (19/12)
 - [ ] Video A (diario della challenge): fermo finché il conto non recupera; gli screenshot li dai tu quando decidi
 - [ ] Regole: etichetta "contenuto generato con AI" e indicazione chiara dei contenuti sponsorizzati
       o in affiliazione (#adv), più l'avvertenza sui rischi del trading

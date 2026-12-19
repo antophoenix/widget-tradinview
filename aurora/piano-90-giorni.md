@@ -1,6 +1,6 @@
 # Aurora: piano di 90 giorni per TikTok e Instagram
 
-Account: **TikTok @auroraAifx** · **Instagram @antofxai** (affiliazione Fintokei)
+Account: **TikTok @auroraAifx** · **Instagram @antofxai** (affiliazione in futuro: per ora nessun nome di prop firm)
 Basato sull'analisi vidIQ del 19 dicembre 2026: video TikTok e Reel degli ultimi 30 giorni che hanno
 fatto molte più visualizzazioni del solito per il loro autore. Ricerche: prop firm e payout,
 finanza in italiano, ganci sugli errori nel trading, influencer AI e soldi.
@@ -38,8 +38,8 @@ le challenge delle prop firm**. È un'indicazione da un campione piccolo, non un
    (il tuo bot) e documentato. Le perdite si mostrano anche loro: creano fiducia ed è il formato "One bad month" che funziona.
 2. **Trasparenza.** Etichetta "contenuto generato con AI" sui video. Sui post con il link di affiliazione: #adv o
    "link in affiliazione". In bio e nelle didascalie: "Il trading comporta rischi di perdita. Non è consulenza finanziaria."
-3. **Coerenza con Fintokei.** Oggi il bot gira su FundedNext. Se Aurora promuove Fintokei, la challenge che racconta
-   dovrebbe essere su Fintokei, altrimenti non mostrare il nome dell'altra prop firm.
+3. **Nessun nome di prop firm (decisione del 19/12).** Non siamo ancora affiliati: si parla di "challenge da prop trader"
+   in generale, senza nomi né link, su TikTok e su Instagram. Prima si fanno follower, poi si valuta l'affiliazione.
 
 ---
 
