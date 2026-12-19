@@ -19,8 +19,9 @@ bot e Aurora, con gli spazi liberi già assegnati.
 - [x] Collegamento Google Calendar verificato
 - [?] Schema dei turni di lavoro (es. 6-14, 14-22, riposi: fissi o a rotazione?)
 - [?] Orario delle lezioni e date degli esami
-- [?] Giorni e orari della palestra
-- [?] Impegni fissi di famiglia
+- [x] Palestra: 3 allenamenti da 1h30 a settimana, mai il mercoledì, da coordinare con Sofia (scheda in `assistente/palestra.md`)
+- [?] Giorni preferiti di Sofia
+- [x] Impegni di famiglia: li inserite tu o Grace a mano; l'assistente segnala "creato da Grace"
 - [ ] Inserire gli eventi ricorrenti nel calendario
 - [ ] Inserire le scadenze (esami, project work, inglese entro aprile)
 
@@ -52,7 +53,7 @@ che fa pensare a un esame di ragioneria o economia aziendale. Mi mancano i detta
 **Dove arrivare:** bot stabile con regole chiare, risultati misurati e un tempo fisso
 a settimana per controllarlo, invece di interventi a ogni ora.
 
-- [x] Bot funzionante su conto di prova
+- [x] Bot funzionante su conto di prova; al momento gira da solo, si valuta strada facendo
 - [ ] Cambiare la password della dashboard (in sospeso dalla chat del bot)
 - [?] Obiettivo: superare la challenge? Con quali regole (drawdown massimo, target)?
 - [ ] Registro settimanale dei risultati (operazioni, profitto, drawdown)
@@ -60,15 +61,17 @@ a settimana per controllarlo, invece di interventi a ogni ora.
 
 ---
 
-## 3. Inglese (scadenza: aprile)
+## 3. Inglese (placement test entro marzo)
 
-**Dove siamo:** partenza da zero. C'è una chat sul PC su un'app per imparare dall'A0 al B1,
-ferma a "Vuoi che lo prepari?".
+**Dove siamo:** partenza da zero. C'è un'app di inglese costruita da te (`D:\games\app inglese`, online
+su Cloudflare con accesso via email) che va dall'A0 al B1, con test e simulazioni da 90 punti.
+La chat si era fermata alla proposta di salvare i progressi online (database D1 e pagina /admin).
 
-**Dove arrivare:** il livello richiesto entro aprile.
+**Dove arrivare:** livello B1 e placement test superato **entro marzo** (lettura, scrittura,
+comprensione scritta e orale).
 
-- [?] Cosa serve ad aprile: esame (quale? livello A2, B1?) o requisito universitario?
-- [?] Data esatta
+- [x] Obiettivo: B1, placement test entro marzo
+- [?] Di quale università o ente è il placement test? (serve per verificare formato e punteggio minimo)
 - [ ] Scegliere un solo metodo (l'app della chat sul PC oppure un'app pronta) e smettere di cercare
 - [ ] 25 minuti al giorno nel calendario, all'orario più costante della giornata
 - [ ] Test di livello ogni 4 settimane
@@ -83,7 +86,8 @@ ferma a "Vuoi che lo prepari?".
 
 **Dove arrivare:** un prodotto chiaro, con un cliente tipo, un prezzo e una pagina di vendita.
 
-- [?] Quale delle due vuoi vendere, e a chi (trader principianti, prop trader, community)?
+- [ ] Rifare la dashboard nello stile del reel Instagram indicato (serve vederlo: video o screenshot)
+- [?] A chi venderla (trader principianti, prop trader, community)?
 - [ ] Definire cosa fa in una frase
 - [ ] Verificare che i widget TradingView si possano usare in un prodotto a pagamento (condizioni d'uso)
 - [ ] Pagina di vendita e prezzo
@@ -94,17 +98,19 @@ ferma a "Vuoi che lo prepari?".
 
 **Dove siamo:**
 - Aurora nasce per portare iscritti a Fintokei tramite affiliazione;
+- **TikTok @auroraAifx collegato a vidIQ** (19/12), può pubblicare;
+- **Instagram @antofxai = canale dell'affiliazione**: video di spiegazione di finanza con Aurora, più foto e video di lei per attirare attenzione;
+- Higgsfield: piano gratuito, 10 crediti + 3 generazioni "cameo" gratuite;
 - video pronto sul PC: `aurora_stivale_business_v2.mp4`, didascalia ancora da scrivere;
 - Higgsfield: va completato il login dal PC (Impostazioni → Connettori);
-- TikTok di Aurora: **non collegato** né a Higgsfield né a vidIQ (link inviati il 19/12);
-- Instagram collegato a vidIQ: **@antofxai** ("AutoFx | Finanza e trading IA"). Non è un profilo di Aurora.
+
 
 **Dove arrivare:** un canale con una nicchia chiara che porta clic al link di affiliazione,
 con i risultati misurati.
 
 - [?] Programma di affiliazione Fintokei già attivo? Link e commissioni?
-- [?] Aurora ha un suo Instagram, o usiamo @antofxai?
-- [ ] Collegare TikTok di Aurora (link inviati)
+- [x] Instagram dell'affiliazione: @antofxai
+- [x] TikTok di Aurora collegato a vidIQ
 - [ ] Completare il login Higgsfield dal PC
 - [ ] Didascalia per il video pronto, poi pubblicazione
 - [ ] Scelta della nicchia con dati vidIQ (circa 20 crediti, da approvare)
@@ -127,4 +133,9 @@ Esempio: "Lunedì turno 6-14 → 15:30 palestra, 17:00 inglese 25 min, 17:30 stu
 - [ ] Calendario completo (punto 0): senza quello l'assistente non può suggerire niente di sensato
 - [ ] Regole di pianificazione (es. niente studio pesante dopo il turno di notte, un giorno libero a settimana)
 - [ ] Attività programmata: piano del giorno ogni mattina e riepilogo della settimana ogni domenica
-- [?] Dove vuoi ricevere il piano: in questa app, via email o come eventi nel calendario?
+- [ ] Orari settimanali: mandi la foto dei turni in questa chat, l'assistente li inserisce nel calendario
+- [ ] Lezioni sincrone e tutoraggi nel calendario
+- [ ] Calendario condiviso con Grace (calendario "Famiglia" di Google): impegni di famiglia, palestra, studio;
+      per i social solo "Pubblicazione Instagram/TikTok", senza dettagli
+- [ ] App semplice per Grace (Android): calendario + lista della spesa condivisa a macro-aree + note vocali
+- [x] Scheda palestra leggibile dall'assistente ("palestra giorno 1" → un esercizio alla volta)
