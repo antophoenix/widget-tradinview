@@ -20,7 +20,7 @@ bot e Aurora, con gli spazi liberi già assegnati.
 - [?] Schema dei turni di lavoro (es. 6-14, 14-22, riposi: fissi o a rotazione?)
 - [?] Orario delle lezioni e date degli esami
 - [x] Palestra: 3 allenamenti da 1h30 a settimana, mai il mercoledì, da coordinare con Sofia (scheda in `assistente/palestra.md`)
-- [?] Giorni preferiti di Sofia
+- [x] Sofia: mai mercoledì, mai lun-ven 6:00-14:30, niente notte. Programmazione automatica affidata a Nyx (19/12)
 - [x] Impegni di famiglia: li inserite tu o Grace a mano; l'assistente segnala "creato da Grace"
 - [ ] Inserire gli eventi ricorrenti nel calendario
 - [ ] Inserire le scadenze (esami, project work, inglese entro aprile)
@@ -113,6 +113,7 @@ con i risultati misurati.
 - [x] TikTok di Aurora collegato a vidIQ
 - [ ] Completare il login Higgsfield dal PC
 - [ ] Didascalia per il video pronto, poi pubblicazione
+- [ ] Pulizia PC: cancellare video e caroselli già pubblicati (affidata alla chat Fintokei, 19/12; cancella solo dopo il tuo ok)
 - [ ] Scelta della nicchia con dati vidIQ (circa 20 crediti, da approvare)
 - [ ] Regole: etichetta "contenuto generato con AI" e indicazione chiara dei contenuti sponsorizzati
       o in affiliazione (#adv), più l'avvertenza sui rischi del trading
@@ -133,9 +134,9 @@ Esempio: "Lunedì turno 6-14 → 15:30 palestra, 17:00 inglese 25 min, 17:30 stu
 - [ ] Calendario completo (punto 0): senza quello l'assistente non può suggerire niente di sensato
 - [ ] Regole di pianificazione (es. niente studio pesante dopo il turno di notte, un giorno libero a settimana)
 - [ ] Attività programmata: piano del giorno ogni mattina e riepilogo della settimana ogni domenica
-- [ ] Orari settimanali: mandi la foto dei turni in questa chat, l'assistente li inserisce nel calendario
+- [ ] Cartella orari sul PC: Nyx legge la foto e inserisce turni, lezioni e tutoraggi nel calendario (affidato alla chat di Nyx, 19/12)
 - [ ] Lezioni sincrone e tutoraggi nel calendario
 - [ ] Calendario condiviso con Grace (calendario "Famiglia" di Google): impegni di famiglia, palestra, studio;
       per i social solo "Pubblicazione Instagram/TikTok", senza dettagli
-- [ ] App semplice per Grace (Android): calendario + lista della spesa condivisa a macro-aree + note vocali
+- [ ] App semplice per Grace (Android): calendario + lista della spesa condivisa a macro-aree + note vocali (affidata alla chat di Nyx, 19/12)
 - [x] Scheda palestra leggibile dall'assistente ("palestra giorno 1" → un esercizio alla volta)
