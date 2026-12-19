@@ -114,7 +114,8 @@ con i risultati misurati.
 - [ ] Completare il login Higgsfield dal PC
 - [ ] Didascalia per il video pronto, poi pubblicazione
 - [ ] Pulizia PC: cancellare video e caroselli già pubblicati (affidata alla chat Fintokei, 19/12; cancella solo dopo il tuo ok)
-- [ ] Scelta della nicchia con dati vidIQ (circa 20 crediti, da approvare)
+- [x] Analisi trend con vidIQ (20 crediti, 19/12) e piano di 90 giorni: `aurora/piano-90-giorni.md`
+- [?] La challenge raccontata da Aurora va fatta su Fintokei (oggi il bot gira su FundedNext)
 - [ ] Regole: etichetta "contenuto generato con AI" e indicazione chiara dei contenuti sponsorizzati
       o in affiliazione (#adv), più l'avvertenza sui rischi del trading
 - [ ] Calendario dei contenuti: 3–4 video a settimana prodotti in un unico blocco
