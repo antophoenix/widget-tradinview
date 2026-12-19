@@ -142,7 +142,8 @@ Esempio: "Lunedì turno 6-14 → 15:30 palestra, 17:00 inglese 25 min, 17:30 stu
 - [ ] Calendario completo (punto 0): senza quello l'assistente non può suggerire niente di sensato
 - [ ] Regole di pianificazione (es. niente studio pesante dopo il turno di notte, un giorno libero a settimana)
 - [ ] Attività programmata: piano del giorno ogni mattina e riepilogo della settimana ogni domenica
-- [ ] Cartella orari sul PC: Nyx legge la foto e inserisce turni, lezioni e tutoraggi nel calendario (affidato alla chat di Nyx, 19/12)
+- [x] Foto degli orari: dal telefono (pulsante "📷 Orari") o copiate in `D:\games\assistente\orari`; Nyx le legge da sola e le mette in Outlook, senza doppioni (19/12)
+- [x] Turni dal 20/12 al 3/1 in Outlook (9 turni, Filiale 77)
 - [ ] Lezioni sincrone e tutoraggi nel calendario
 - [ ] Calendario condiviso con Grace, consultabile dalla sua app: lei vede gli impegni e scrive cosa c'è da fare;
       per i social solo "Pubblicazione Instagram/TikTok", senza dettagli. **Grace non riceve notifiche**
