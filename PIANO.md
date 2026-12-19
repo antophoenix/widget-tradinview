@@ -46,7 +46,7 @@ che fa pensare a un esame di ragioneria o economia aziendale. Mi mancano i detta
 
 **Dove siamo** (dalle chat sul PC):
 - bot su MT5 con strategia breakout/Fibonacci, cartella `D:\games\trading-agent`;
-- conto di prova su FundedNext: saldo circa 9.507 €, rischio 0,25% per operazione;
+- challenge vera in uso: **Fintokei** (FundedNext era solo una demo, 19/12); rischio 0,25% per operazione;
 - ultimi interventi: messaggio "TP1 debole" e tunnel Cloudflare per la dashboard;
 - in sospeso: cambiare la password della dashboard nel file `.env`, riga 121.
 
@@ -119,7 +119,9 @@ con i risultati misurati.
 - [x] Pulizia PC: circa 815 MB di video già pubblicati spostati nel Cestino (19/12). **Da fare tu: svuotare il Cestino.** Tenuti: reel stivale non pubblicato, immagini di riferimento di Aurora, script
 - [ ] Produzione video affidata alla chat Fintokei (ha Gemini): genera lei, tu scarichi e controlli prima di pubblicare (19/12)
 - [x] Analisi trend con vidIQ (20 crediti, 19/12) e piano di 90 giorni: `aurora/piano-90-giorni.md`
-- [?] La challenge raccontata da Aurora va fatta su Fintokei (oggi il bot gira su FundedNext)
+- [x] La challenge raccontata da Aurora è quella vera su Fintokei (19/12)
+- [x] TikTok @auroraAifx: solo lifestyle e Aurora, niente Fintokei né affiliazione; il link va solo su Instagram @antofxai con #adv (19/12)
+- [ ] Video A (diario della challenge): fermo finché il conto non recupera; gli screenshot li dai tu quando decidi
 - [ ] Regole: etichetta "contenuto generato con AI" e indicazione chiara dei contenuti sponsorizzati
       o in affiliazione (#adv), più l'avvertenza sui rischi del trading
 - [ ] Calendario dei contenuti: 3–4 video a settimana prodotti in un unico blocco
