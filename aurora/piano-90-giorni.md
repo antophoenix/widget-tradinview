@@ -75,15 +75,16 @@ Adattati in italiano dai formati che funzionano. Testo grande in alto + prima fr
 
 ## 5. La settimana tipo
 
-| Giorno | TikTok @auroraAifx | Instagram @antofxai | Tempo |
+**Aggiornato il 20/12:** su TikTok solo lifestyle (calendario in `tiktok-lifestyle.md`). I video A, B e C vanno solo su Instagram.
+
+| Giorno | TikTok @auroraAifx (solo lifestyle) | Instagram @antofxai | Tempo |
 |---|---|---|---|
-| Lun | Video B (notizia) | Stesso video come Reel | 5 min (pubblicazione) |
+| Lun | Video lifestyle | Reel B (notizia) | 5 min (pubblicazione) |
 | Mar | — | Storia: sondaggio ("Oro su o giù questa settimana?") | 3 min |
-| Gio | Video C (errori) | Reel + **carosello** C | 5 min |
+| Gio | Video lifestyle | Reel + **carosello** C | 5 min |
 | Ven | — | Storia: risultato del bot a metà settimana | 3 min |
-| Sab | **Produzione** di tutti i contenuti della settimana dopo | | 3 h |
-| Dom | Video A (diario della challenge) | Reel A + storia con link di affiliazione | 5 min + 20 min di analisi dei numeri |
-| Libero | Video D (lifestyle), quando ci sono i crediti | Foto di Aurora nel feed | — |
+| Sab | Video lifestyle · **Produzione** della settimana dopo | | 3 h |
+| Dom | — | Reel A (diario della challenge, quando ci sono gli screen) | 5 min + 20 min di analisi dei numeri |
 
 Totale: circa 4 h 30 a settimana. **Mercoledì libero.**
 
