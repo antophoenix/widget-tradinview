@@ -40,3 +40,30 @@ Riferimento: reel Instagram di @notanotheragency.ai, "Claude asked who I want to
 - grafici: SVG semplici (anelli, barre, ragnatela) disegnati a mano o con una libreria leggera
 - font: uno moderno e arrotondato per i numeri grandi (es. Inter, Geist, Space Grotesk)
 - rispettare `prefers-reduced-motion`
+
+## Secondo riferimento: il planner "Dayglow" (video del 20 dicembre 2026)
+
+Stesso vetro e stessi bagliori, ma tutto rosa e magenta, e soprattutto **ogni riquadro si usa con le mani**,
+non si guarda soltanto. Questi sono i gesti da riprendere:
+
+| Gesto | Esempio nel video | Dove usarlo da noi |
+|---|---|---|
+| **Quadrante da trascinare** | sonno 2:36 h, con il dito sull'arco e i pulsanti −30 min / +30 min / +1 h | sonno (Nyx); rischio per operazione o perdita giornaliera usata (trading) |
+| **Tocca per riempire** | bicchiere d'acqua che si riempie, 4 di 6, più "+ glass", "+ bottle 0.5 L" e "− glass" | acqua (Nyx); obiettivo di guadagno della challenge (trading, solo dati veri) |
+| **Anello con pulsanti rapidi** | passi 4.500 di 5.500, con +1.000, +250 e −1.000 | studio in minuti, inglese, video di Aurora della settimana |
+| **Cursore con un personaggio** | omino da trascinare verso il traguardo | avanzamento del programma di 90 giorni o di un esame |
+| **Contatore con oggetto disegnato** | libro e "4 pagine", con −1, +1 e +10 | pagine studiate, capitoli |
+| **Faccine per l'umore** | 5 emoji, "How do you feel today?" | umore e energia (Nyx) |
+| **Routine da spuntare** | "Evening 2/5" con spunte animate | routine serale, "Prima di operare" (trading), palestra giorno 1 |
+| **Consiglio del coach** | riga piccola in fondo, es. "Coach tip: Try lights out 30 minutes earlier tonight" | Nyx scrive un consiglio breve sotto ogni riquadro |
+| **Menu laterale** | Today, My week, Journal, Goals | Oggi, Settimana, Diario, Obiettivi |
+
+Regole in più:
+- **ogni numero si cambia** con un gesto (trascina, tocca, +/−), non solo da un modulo;
+- **badge di stato** in alto a destra del riquadro: "Behind", "Goal hit", "82%" (da noi: "Indietro", "Obiettivo raggiunto");
+- **risposta immediata**: il bicchiere si riempie, l'anello avanza, la spunta compare con una piccola animazione (150–300 ms);
+- **bersagli grandi** per il dito (almeno 44–48 px), mai sovrapposti (vedi l'errore già corretto su iPhone);
+- per il trading **nessun dato inventato**: i gesti servono a impostare e consultare, i numeri del conto arrivano solo dal bot.
+
+Palette per questo stile: **Rosa neon** (`#150a14` → `#2a0f26`, accento `#ff5fd2`) oppure una variante "Dayglow"
+più luminosa: fondo `#4a0e4e` → `#8e1a7a`, accento `#ff7ce5`, testo bianco.
