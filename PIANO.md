@@ -87,7 +87,7 @@ comprensione scritta e orale).
 **Dove arrivare:** un prodotto chiaro, con un cliente tipo, un prezzo e una pagina di vendita.
 
 - [x] Stile scelto dal reel: `design/stile-dashboard.md` (vetro, bagliori, interattiva, 5 palette)
-- [x] `index.html` rifatta nel nuovo stile, con Impostazioni per cambiare i colori, checklist "Prima di operare" e tessere delle borse (19/12)
+- [x] Dashboard dei mercati (`index.html`) eliminata su richiesta (20/12): non serve
 - [ ] Sniper Dashboard nel nuovo stile (affidata alla sua chat sul PC, 19/12: parte quando riaccendi il PC)
 - [ ] Dashboard dell'assistente e app di Grace nel nuovo stile (affidate a Nyx, 19/12)
 - [?] A chi venderla (trader principianti, prop trader, community)?
