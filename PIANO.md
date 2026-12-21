@@ -47,6 +47,8 @@ che fa pensare a un esame di ragioneria o economia aziendale. Mi mancano i detta
 **Dove siamo** (dalle chat sul PC):
 - bot su MT5 con strategia breakout/Fibonacci, cartella `D:\games\trading-agent`;
 - challenge vera in uso: **Fintokei** (FundedNext era solo una demo, 19/12); rischio 0,25% per operazione;
+  **niente VPS: Fintokei non li accetta (21/12)**. Il bot gira solo sul PC di casa, quindi il PC deve restare acceso
+  (in sospensione dalle 00:00 alle 07:00 il bot è fermo);
 - ultimi interventi: messaggio "TP1 debole" e tunnel Cloudflare per la dashboard;
 - in sospeso: cambiare la password della dashboard nel file `.env`, riga 121.
 
