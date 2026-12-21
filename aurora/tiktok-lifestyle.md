@@ -51,7 +51,7 @@ Una frase ricorrente per farsi riconoscere: **"Io sono Aurora, e non esisto. Ma 
 | Dom 27/12 | Domenica lenta | 2. POV | "POV: è domenica e non apri i grafici" |
 | Mar 29/12 | Outfit di Capodanno | 3. Outfit check | "3 outfit per Capodanno, vota il tuo" |
 | Gio 31/12 | Ultimo giorno dell'anno | 4. Una giornata con me | "Il mio 31 dicembre in 20 secondi" |
-| Sab 2/1 | Propositi 2027 | 2. POV | "POV: scrivi i propositi 2027 e sono tutti uguali al 2026" |
+| Sab 2/1 | Serie, puntata 1 | Serie | "UN'AI PROVA A ESSERE UMANA – PT. 1: il caffè al bancone" |
 | Lun 4/1 | Rientro | 4. Una giornata con me | "Primo lunedì dell'anno, giornata con me" |
 
 Mercoledì resta libero per te: i video del mercoledì li prepara e programma la chat Aurora in anticipo.
@@ -61,6 +61,28 @@ Mercoledì resta libero per te: i video del mercoledì li prepara e programma la
 > [una riga che riprende il gancio] + una domanda per i commenti
 > Aurora è un personaggio creato con l'AI ✨
 > #aurora #aiinfluencer #lifestyle #milano #giornataconme (+1–2 hashtag della settimana: #natale, #capodanno)
+
+## Ricerca vidIQ del 21/12/2026 (video TikTok che vanno sopra la media, ultimi 30 giorni)
+
+Cosa funziona per i personaggi AI:
+- **Slideshow di immagini AI dello stesso personaggio + testo POV** (2M di visualizzazioni, fatto in meno di un'ora):
+  "POV: You refuse to have just one aesthetic", 7 outfit in 21 s, musica pop subito, video in loop.
+- **"Stessa persona, scene diverse"**: montaggio a tempo di musica, testo fisso "same person btw".
+  Funziona perché il personaggio è riconoscibile ovunque.
+- Montaggi veloci (8–20 s) con molti tagli e solo musica. Niente voce.
+
+Cosa funziona in Italia (lifestyle):
+- Faccia in camera **dal primo secondo**, con il testo in MAIUSCOLO in alto ("ECCO COME PASSO LA MIA DOMENICA").
+- **Serie con numero** ("PROVO TUTTI I LAVORI DEI MIEI AMICI PT. 2"): la gente torna per la parte dopo.
+- "Vi porto con me…" (negozio, città, cena): la telecamera in prima persona.
+- Situazioni in cui riconoscersi ("ma vi pare normale…") più che vite perfette.
+
+### Cambi al piano
+1. **Photo dump → slideshow a tema con POV**, sempre con lo stesso personaggio: "POV: Aurora non riesce a scegliere un solo stile".
+2. **Nuova serie fissa**, "UN'AI PROVA A ESSERE UMANA – PT. 1, 2, 3…": Aurora prova cose normali (il caffè al bancone, i saldi,
+   il cenone, il treno in ritardo). Una puntata a settimana: dà un motivo per seguire.
+3. **"Vi porto con me"**: Aurora in prima persona a Milano (mercatini, Duomo, aperitivo).
+4. Tutti i video partono con la faccia di Aurora e il testo grande già al primo fotogramma. Durata 8–20 s, in loop quando si può.
 
 ## Come si misura (ogni domenica, 10 minuti)
 
