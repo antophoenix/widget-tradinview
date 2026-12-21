@@ -11,7 +11,10 @@ e a portare follower.
 2. **Niente persone reali**: non imitare celebrità, marchi o creator riconoscibili. Musica solo dalla libreria di TikTok.
 3. **Niente promesse di soldi** e niente "vita da trader ricca": Aurora è una ragazza normale con una passione.
 4. **Stessa Aurora sempre**: si parte sempre dalle immagini di riferimento (`aurora_ufficiale.png`, scheda di Aurora).
-5. Ogni video passa da "da controllare": lo guardi tu prima che esca.
+5. **Durata minima 30 secondi** (decisione del 21/12): si collegano più clip Gemini da 8 s (di solito 4 clip = 32 s)
+   come una mini storia con inizio, momento centrale e finale che si ricollega all'inizio (loop).
+   Gli slideshow: 7–8 immagini da circa 4 s, più una clip di apertura se serve.
+5b. Ogni video passa da "da controllare": lo guardi tu prima che esca.
 6. **Mai domande aperte** tipo "chiedimi quello che vuoi" o "cosa vorresti vedermi fare": attirano richieste esplicite.
    Solo domande **a scelta chiusa** (A o B, mare o montagna, outfit 1/2/3).
 7. **Commenti:** su TikTok attiva Impostazioni → Privacy → Commenti → "Filtra commenti spam e offensivi" e il filtro
@@ -86,7 +89,7 @@ Cosa funziona in Italia (lifestyle):
 2. **Nuova serie fissa**, "UN'AI PROVA A ESSERE UMANA – PT. 1, 2, 3…": Aurora prova cose normali (il caffè al bancone, i saldi,
    il cenone, il treno in ritardo). Una puntata a settimana: dà un motivo per seguire.
 3. **"Vi porto con me"**: Aurora in prima persona a Milano (mercatini, Duomo, aperitivo).
-4. Tutti i video partono con la faccia di Aurora e il testo grande già al primo fotogramma. Durata 8–20 s, in loop quando si può.
+4. Tutti i video partono con la faccia di Aurora e il testo grande già al primo fotogramma. Durata almeno 30 s (più clip collegate), in loop quando si può.
 
 ## Come si misura (ogni domenica, 10 minuti)
 
