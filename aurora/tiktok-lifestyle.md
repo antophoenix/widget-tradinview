@@ -12,6 +12,10 @@ e a portare follower.
 3. **Niente promesse di soldi** e niente "vita da trader ricca": Aurora è una ragazza normale con una passione.
 4. **Stessa Aurora sempre**: si parte sempre dalle immagini di riferimento (`aurora_ufficiale.png`, scheda di Aurora).
 5. Ogni video passa da "da controllare": lo guardi tu prima che esca.
+6. **Mai domande aperte** tipo "chiedimi quello che vuoi" o "cosa vorresti vedermi fare": attirano richieste esplicite.
+   Solo domande **a scelta chiusa** (A o B, mare o montagna, outfit 1/2/3).
+7. **Commenti:** su TikTok attiva Impostazioni → Privacy → Commenti → "Filtra commenti spam e offensivi" e il filtro
+   per parole chiave. Le richieste esplicite non si rispondono mai: si eliminano e, se insistono, si blocca l'utente.
 
 ## Chi è Aurora su TikTok (il personaggio)
 
@@ -45,7 +49,7 @@ Una frase ricorrente per farsi riconoscere: **"Io sono Aurora, e non esisto. Ma 
 
 | Giorno | Video | Formato | Gancio |
 |---|---|---|---|
-| Lun 21/12 | Presentazione | 6. Domanda | "Io sono Aurora, e non esisto. Chiedimi quello che vuoi" |
+| Lun 21/12 | Presentazione | 6. Domanda | "Io sono Aurora, e non esisto. Caffè o cappuccino? Scegli tu 👇" |
 | Mer 23/12 | Natale in città | 1. Photo dump | "Milano a Natale vista da un'AI ✨" |
 | Ven 25/12 | Pranzo di Natale | 5. AI vs realtà | "Come mi immaginate a Natale / come sono davvero" |
 | Dom 27/12 | Domenica lenta | 2. POV | "POV: è domenica e non apri i grafici" |
