@@ -145,8 +145,9 @@ Esempio: "Lunedì turno 6-14 → 15:30 palestra, 17:00 inglese 25 min, 17:30 stu
 - [x] Foto degli orari: dal telefono (pulsante "📷 Orari") o copiate in `D:\games\assistente\orari`; Nyx le legge da sola e le mette in Outlook, senza doppioni (19/12)
 - [x] Turni dal 20/12 al 3/1 in Outlook (9 turni, Filiale 77)
 - [ ] Lezioni sincrone e tutoraggi nel calendario
-- [ ] Calendario condiviso con Grace, consultabile dalla sua app: lei vede gli impegni e scrive cosa c'è da fare;
-      per i social solo "Pubblicazione Instagram/TikTok", senza dettagli. **Grace non riceve notifiche**
+- [ ] **Grace non vuole app (21/12).** I suoi eventi arrivano dal suo Google Calendar tramite l'"indirizzo segreto in
+      formato iCal" (solo lettura): Nyx li copia nel nostro Outlook con la categoria "Grace", senza promemoria,
+      e ne tiene conto quando pianifica palestra e studio. Il link segreto si salva solo sul PC e non si mostra mai.
 - [ ] Avvisi solo per te, tramite Outlook (Google Calendar resta fuori), affidati a Nyx (19/12)
-- [ ] App semplice per Grace (Android): calendario + lista della spesa condivisa a macro-aree + note vocali (affidata alla chat di Nyx, 19/12)
+- [~] App per Grace "Casa": **sospesa il 21/12, Grace non la vuole.** Non si cancella senza chiedere; Tailscale sul suo telefono non serve più
 - [x] Scheda palestra leggibile dall'assistente ("palestra giorno 1" → un esercizio alla volta)
