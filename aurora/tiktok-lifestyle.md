@@ -11,7 +11,7 @@ e a portare follower.
 2. **Niente persone reali**: non imitare celebrità, marchi o creator riconoscibili. Musica solo dalla libreria di TikTok.
 3. **Niente promesse di soldi** e niente "vita da trader ricca": Aurora è una ragazza normale con una passione.
 4. **Stessa Aurora sempre**: si parte sempre dalle immagini di riferimento (`aurora_ufficiale.png`, scheda di Aurora).
-5. **Durata minima 30 secondi** (decisione del 21/12): si collegano più clip Gemini da 8 s (di solito 4 clip = 32 s)
+5. **Durata minima 30 secondi, solo su TikTok** (21/12; su Instagram 7-10 s, vedi `instagram-test-reel-corti.md`): si collegano più clip Gemini da 8 s (di solito 4 clip = 32 s)
    come una mini storia con inizio, momento centrale e finale che si ricollega all'inizio (loop).
    Gli slideshow: 7–8 immagini da circa 4 s, più una clip di apertura se serve.
 5b. Ogni video passa da "da controllare": lo guardi tu prima che esca.
