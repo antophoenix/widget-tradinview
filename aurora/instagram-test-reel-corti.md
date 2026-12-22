@@ -30,3 +30,9 @@ Gli altri 5: 2 lifestyle e 3 trading, per confrontare gli argomenti a parità di
 - Salti sotto il 40%.
 - Visione media oltre metà del video.
 - Si annotano i dati 48 ore dopo ogni uscita; si decide dopo il sesto Reel.
+
+## Pubblicazione in autonomia (22/12)
+
+Per questi 6 Reel la chat Aurora crea e pubblica da sola, senza controllo preventivo dell'utente. Uno al giorno al massimo.
+Si ferma e chiede se: serve spendere, un dato o una notizia non è verificabile, il viso o le mani sono venuti male,
+oppure il contenuto parla di risultati del conto. TikTok resta con il controllo dell'utente.
