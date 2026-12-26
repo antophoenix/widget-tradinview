@@ -91,6 +91,8 @@ comprensione scritta e orale).
 - [x] Stile scelto dal reel: `design/stile-dashboard.md` (vetro, bagliori, interattiva, 5 palette)
 - [x] Dashboard dei mercati (`index.html`) eliminata su richiesta (20/12): non serve
 - [ ] Sniper Dashboard nel nuovo stile (affidata alla sua chat sul PC, 19/12: parte quando riaccendi il PC)
+- [ ] Sniper Dashboard e Nyx si scambiano: con Nyx chiusa funziona, quindi probabile stesso indirizzo. Spostare Nyx (26/12)
+- [ ] Sniper Dashboard: pagina Budget mensile, con i dati 2026 conservati e confrontabili col 2027 (26/12)
 - [ ] Dashboard dell'assistente e app di Grace nel nuovo stile (affidate a Nyx, 19/12)
 - [?] A chi venderla (trader principianti, prop trader, community)?
 - [ ] Definire cosa fa in una frase
